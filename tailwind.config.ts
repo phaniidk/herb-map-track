@@ -47,6 +47,20 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        nature: {
+          primary: "hsl(var(--nature-primary))",
+          secondary: "hsl(var(--nature-secondary))",
+          accent: "hsl(var(--nature-accent))",
+        },
+        earth: {
+          brown: "hsl(var(--earth-brown))",
+        },
+        forest: {
+          green: "hsl(var(--forest-green))",
+        },
+        sage: {
+          green: "hsl(var(--sage-green))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -57,6 +71,15 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+      },
+      backgroundImage: {
+        "gradient-nature": "var(--gradient-nature)",
+        "gradient-earth": "var(--gradient-earth)",
+        "gradient-forest": "var(--gradient-forest)",
+      },
+      boxShadow: {
+        nature: "var(--shadow-nature)",
+        soft: "var(--shadow-soft)",
       },
       borderRadius: {
         lg: "var(--radius)",

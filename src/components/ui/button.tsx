@@ -15,6 +15,10 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        nature: "bg-gradient-nature text-white shadow-nature hover:shadow-lg transition-all duration-300 hover:scale-105",
+        earth: "bg-earth-brown text-white hover:bg-earth-brown/90 shadow-soft",
+        forest: "bg-gradient-forest text-white hover:shadow-lg transition-all duration-300",
+        sage: "bg-sage-green text-foreground hover:bg-sage-green/80",
       },
       size: {
         default: "h-10 px-4 py-2",
